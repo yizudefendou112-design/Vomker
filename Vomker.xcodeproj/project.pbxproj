@@ -1,0 +1,514 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		15RKV87730A07I52I19O2U3E /* Pods_Vomker.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8389U865YU3TLV9991931U19 /* Pods_Vomker.framework */; };
+		CP060LET100K8618074W1V41 /* QMeadowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = SD055BZ2W0BI412130O88443 /* QMeadowController.swift */; };
+		CX4DL3D37E8O203W20NP7724 /* GILikeManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FN1M0S0961L8347CK9752Z80 /* GILikeManagerView.swift */; };
+		EK2J21I9C82169CZBBO14033 /* CFollowCenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = JT2134B905RRXH1I01323656 /* CFollowCenterView.swift */; };
+		FQTU444R325G9Y52662H92L9 /* GAZContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF701I7WI5N50S6M5919NA7Z /* GAZContentView.swift */; };
+		GNR601C9678I39F5U78474Z5 /* YStoreController.swift in Sources */ = {isa = PBXBuildFile; fileRef = GO29W16W845F848357H38V33 /* YStoreController.swift */; };
+		HK65P6W9956D8603H4HK98G2 /* CEIListObject.swift in Sources */ = {isa = PBXBuildFile; fileRef = BX47ZIO155110JM1481A570R /* CEIListObject.swift */; };
+		IL929J019822OH98Q1PGQ165 /* CWOutdoorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = RY8Y03B30V2I2633WS2VP28I /* CWOutdoorView.swift */; };
+		MDD452M2U5I7224787945UWM /* XKZBlacklistPlanObject.swift in Sources */ = {isa = PBXBuildFile; fileRef = YP48AMFSB2798301573B33RI /* XKZBlacklistPlanObject.swift */; };
+		MJ2290I5X44K515T1Y00D445 /* LMCenterReportObject.swift in Sources */ = {isa = PBXBuildFile; fileRef = EX35CC35RJ4F24O3J6X457B4 /* LMCenterReportObject.swift */; };
+		RS52Q8ZT81194X8X04560X9W /* OUserLaunchController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC1YM1J558VX3H3406FQB7D9 /* OUserLaunchController.swift */; };
+		SP16334Q53C9B3R649363278 /* XEVLoginObject.swift in Sources */ = {isa = PBXBuildFile; fileRef = VY7JA21DS2421T2X7DB1M8LW /* XEVLoginObject.swift */; };
+		TG832C1251914F0DE03772X2 /* HMainHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = GB2312S47645VCD549465122 /* HMainHomeView.swift */; };
+		UJ50L8RC0P5O10237A32X497 /* ZPHorizonMainController.swift in Sources */ = {isa = PBXBuildFile; fileRef = YX28N7R306Y62UY95CB297UE /* ZPHorizonMainController.swift */; };
+		WW3I6Z264T3N3155H88K6729 /* TMGDetailsDelegateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = HP546843Q2WN7F4H6Z9Y2777 /* TMGDetailsDelegateView.swift */; };
+		YCF5212V25JA8G42A6A12A39 /* PCommentCanyonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SLPU5Q4734952YA9L968M550 /* PCommentCanyonView.swift */; };
+		YNU445759598X7P38UWA91N0 /* KULaunchChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = JV75231GL91D260886W8M721 /* KULaunchChatView.swift */; };
+		YPA95P73W2PEW41BZR5671D6 /* TStoreObject.swift in Sources */ = {isa = PBXBuildFile; fileRef = XT61H8U4A48HW0I11V5Q13EP /* TStoreObject.swift */; };
+		ZQ415173SD1E4CM80NU325K0 /* UDManagerObject.swift in Sources */ = {isa = PBXBuildFile; fileRef = IB18748342612AC778665383 /* UDManagerObject.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2922C358443TO43752632165 /* Pods-Vomker.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Vomker.debug.xcconfig"; path = "Target Support Files/Pods-Vomker/Pods-Vomker.debug.xcconfig"; sourceTree = "<group>"; };
+		7336E7R3543909XE414701YF /* Pods-Vomker.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Vomker.release.xcconfig"; path = "Target Support Files/Pods-Vomker/Pods-Vomker.release.xcconfig"; sourceTree = "<group>"; };
+		8389U865YU3TLV9991931U19 /* Pods_Vomker.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Vomker.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC1YM1J558VX3H3406FQB7D9 /* OUserLaunchController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.swift; path = OUserLaunchController.swift; sourceTree = "<group>"; };
+		BF701I7WI5N50S6M5919NA7Z /* GAZContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.swift; path = GAZContentView.swift; sourceTree = "<group>"; };
+		BX47ZIO155110JM1481A570R /* CEIListObject.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.swift; path = CEIListObject.swift; sourceTree = "<group>"; };
+		EX35CC35RJ4F24O3J6X457B4 /* LMCenterReportObject.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.swift; path = LMCenterReportObject.swift; sourceTree = "<group>"; };
+		FN1M0S0961L8347CK9752Z80 /* GILikeManagerView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.swift; path = GILikeManagerView.swift; sourceTree = "<group>"; };
+		GB2312S47645VCD549465122 /* HMainHomeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.swift; path = HMainHomeView.swift; sourceTree = "<group>"; };
+		GO29W16W845F848357H38V33 /* YStoreController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.swift; path = YStoreController.swift; sourceTree = "<group>"; };
+		HP546843Q2WN7F4H6Z9Y2777 /* TMGDetailsDelegateView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.swift; path = TMGDetailsDelegateView.swift; sourceTree = "<group>"; };
+		IB18748342612AC778665383 /* UDManagerObject.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.swift; path = UDManagerObject.swift; sourceTree = "<group>"; };
+		JT2134B905RRXH1I01323656 /* CFollowCenterView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.swift; path = CFollowCenterView.swift; sourceTree = "<group>"; };
+		JV75231GL91D260886W8M721 /* KULaunchChatView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.swift; path = KULaunchChatView.swift; sourceTree = "<group>"; };
+		L744HM0819YJ13856J7R54UZ /* Vomker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Vomker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		RY8Y03B30V2I2633WS2VP28I /* CWOutdoorView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.swift; path = CWOutdoorView.swift; sourceTree = "<group>"; };
+		SD055BZ2W0BI412130O88443 /* QMeadowController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.swift; path = QMeadowController.swift; sourceTree = "<group>"; };
+		SLPU5Q4734952YA9L968M550 /* PCommentCanyonView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.swift; path = PCommentCanyonView.swift; sourceTree = "<group>"; };
+		VY7JA21DS2421T2X7DB1M8LW /* XEVLoginObject.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.swift; path = XEVLoginObject.swift; sourceTree = "<group>"; };
+		XT61H8U4A48HW0I11V5Q13EP /* TStoreObject.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.swift; path = TStoreObject.swift; sourceTree = "<group>"; };
+		YP48AMFSB2798301573B33RI /* XKZBlacklistPlanObject.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.swift; path = XKZBlacklistPlanObject.swift; sourceTree = "<group>"; };
+		YX28N7R306Y62UY95CB297UE /* ZPHorizonMainController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.swift; path = ZPHorizonMainController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		3U6927R5KPE3S8SF00M91J8X /* Exceptions for "Vomker" folder in "Vomker" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = Y24683YV0Q6Y005NZWVQQ704 /* Vomker */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		464681Q209M2494U04525335 /* Vomker */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3U6927R5KPE3S8SF00M91J8X /* Exceptions for "Vomker" folder in "Vomker" target */,
+			);
+			path = Vomker;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		323345S4TY397PG95J9B453S /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15RKV87730A07I52I19O2U3E /* Pods_Vomker.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		473WM2K2Y98I80GX9057A468 = {
+			isa = PBXGroup;
+			children = (
+				464681Q209M2494U04525335 /* Vomker */,
+				A368432154U1CQ2MY7K16942 /* Products */,
+				95C362J694P521422T388089 /* Pods */,
+				5JB556649XS18L919N484H0E /* Frameworks */,
+				XA552CP900T2066E5KO1H305 /* spectrum */,
+			);
+			sourceTree = "<group>";
+		};
+		5JB556649XS18L919N484H0E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8389U865YU3TLV9991931U19 /* Pods_Vomker.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		95C362J694P521422T388089 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				2922C358443TO43752632165 /* Pods-Vomker.debug.xcconfig */,
+				7336E7R3543909XE414701YF /* Pods-Vomker.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		A368432154U1CQ2MY7K16942 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				L744HM0819YJ13856J7R54UZ /* Vomker.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		XA552CP900T2066E5KO1H305 /* spectrum */ = {
+			isa = PBXGroup;
+			children = (
+				IB18748342612AC778665383 /* UDManagerObject.swift */,
+				HP546843Q2WN7F4H6Z9Y2777 /* TMGDetailsDelegateView.swift */,
+				SLPU5Q4734952YA9L968M550 /* PCommentCanyonView.swift */,
+				RY8Y03B30V2I2633WS2VP28I /* CWOutdoorView.swift */,
+				SD055BZ2W0BI412130O88443 /* QMeadowController.swift */,
+				GB2312S47645VCD549465122 /* HMainHomeView.swift */,
+				JV75231GL91D260886W8M721 /* KULaunchChatView.swift */,
+				AC1YM1J558VX3H3406FQB7D9 /* OUserLaunchController.swift */,
+				YX28N7R306Y62UY95CB297UE /* ZPHorizonMainController.swift */,
+				GO29W16W845F848357H38V33 /* YStoreController.swift */,
+				XT61H8U4A48HW0I11V5Q13EP /* TStoreObject.swift */,
+				BF701I7WI5N50S6M5919NA7Z /* GAZContentView.swift */,
+				JT2134B905RRXH1I01323656 /* CFollowCenterView.swift */,
+				EX35CC35RJ4F24O3J6X457B4 /* LMCenterReportObject.swift */,
+				YP48AMFSB2798301573B33RI /* XKZBlacklistPlanObject.swift */,
+				VY7JA21DS2421T2X7DB1M8LW /* XEVLoginObject.swift */,
+				BX47ZIO155110JM1481A570R /* CEIListObject.swift */,
+				FN1M0S0961L8347CK9752Z80 /* GILikeManagerView.swift */,
+			);
+			path = spectrum;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		Y24683YV0Q6Y005NZWVQQ704 /* Vomker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 43A6903ZF92VV882Q69S2RW6 /* Build configuration list for PBXNativeTarget "Vomker" */;
+			buildPhases = (
+				WN3HP846OSPR48045021I56V /* [CP] Check Pods Manifest.lock */,
+				14R88FM328321515J4K6PZ68 /* Sources */,
+				323345S4TY397PG95J9B453S /* Frameworks */,
+				19YPQ0071A20L372467965MW /* Resources */,
+				5LINDN4AE92AOC86T9719366 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				464681Q209M2494U04525335 /* Vomker */,
+			);
+			name = Vomker;
+			productName = Vomker;
+			productReference = L744HM0819YJ13856J7R54UZ /* Vomker.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4E0E226E7M01I31H0LLB9492 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					Y24683YV0Q6Y005NZWVQQ704 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = KZ263K611310869404A203YF /* Build configuration list for PBXProject "Vomker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 473WM2K2Y98I80GX9057A468;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A368432154U1CQ2MY7K16942 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				Y24683YV0Q6Y005NZWVQQ704 /* Vomker */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		19YPQ0071A20L372467965MW /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		5LINDN4AE92AOC86T9719366 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Vomker/Pods-Vomker-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Vomker/Pods-Vomker-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Vomker/Pods-Vomker-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		WN3HP846OSPR48045021I56V /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Vomker-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		14R88FM328321515J4K6PZ68 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ZQ415173SD1E4CM80NU325K0 /* UDManagerObject.swift in Sources */,
+				WW3I6Z264T3N3155H88K6729 /* TMGDetailsDelegateView.swift in Sources */,
+				YCF5212V25JA8G42A6A12A39 /* PCommentCanyonView.swift in Sources */,
+				IL929J019822OH98Q1PGQ165 /* CWOutdoorView.swift in Sources */,
+				CP060LET100K8618074W1V41 /* QMeadowController.swift in Sources */,
+				TG832C1251914F0DE03772X2 /* HMainHomeView.swift in Sources */,
+				YNU445759598X7P38UWA91N0 /* KULaunchChatView.swift in Sources */,
+				RS52Q8ZT81194X8X04560X9W /* OUserLaunchController.swift in Sources */,
+				UJ50L8RC0P5O10237A32X497 /* ZPHorizonMainController.swift in Sources */,
+				GNR601C9678I39F5U78474Z5 /* YStoreController.swift in Sources */,
+				YPA95P73W2PEW41BZR5671D6 /* TStoreObject.swift in Sources */,
+				FQTU444R325G9Y52662H92L9 /* GAZContentView.swift in Sources */,
+				EK2J21I9C82169CZBBO14033 /* CFollowCenterView.swift in Sources */,
+				MJ2290I5X44K515T1Y00D445 /* LMCenterReportObject.swift in Sources */,
+				MDD452M2U5I7224787945UWM /* XKZBlacklistPlanObject.swift in Sources */,
+				SP16334Q53C9B3R649363278 /* XEVLoginObject.swift in Sources */,
+				HK65P6W9956D8603H4HK98G2 /* CEIListObject.swift in Sources */,
+				CX4DL3D37E8O203W20NP7724 /* GILikeManagerView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		00S7Z32H314NP1L6037BQS16 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		124679415C3931E575F7490N /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2922C358443TO43752632165 /* Pods-Vomker.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Vomker/Vomker.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JPTS6M4T5B;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Vomker/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Vomker;
+				INFOPLIST_KEY_NSCameraUsageDescription = "The APP requires your permission to use the camera function, and video chatting needs to use the camera";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "The APP needs your consent to use the location function to publish dynamic display locations";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "The APP requires your permission to access voice permissions, and video chatting needs to use the voice function";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to your photo library to select videos for publishing.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 16;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = im.seex.lobo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		6C54C0O6870F34GO54LC3920 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		L5965448J4G93R21RP4215L8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7336E7R3543909XE414701YF /* Pods-Vomker.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Vomker/Vomker.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Vomker/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Vomker;
+				INFOPLIST_KEY_NSCameraUsageDescription = "The APP requires your permission to use the camera function, and video chatting needs to use the camera";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "The APP needs your consent to use the location function to publish dynamic display locations";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "The APP requires your permission to access voice permissions, and video chatting needs to use the voice function";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to your photo library to select videos for publishing.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 16;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Vomker.Vomker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		43A6903ZF92VV882Q69S2RW6 /* Build configuration list for PBXNativeTarget "Vomker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				124679415C3931E575F7490N /* Debug */,
+				L5965448J4G93R21RP4215L8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		KZ263K611310869404A203YF /* Build configuration list for PBXProject "Vomker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00S7Z32H314NP1L6037BQS16 /* Debug */,
+				6C54C0O6870F34GO54LC3920 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4E0E226E7M01I31H0LLB9492 /* Project object */;
+}

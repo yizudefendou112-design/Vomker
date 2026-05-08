@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23094" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23084"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="vXz-1I-mIo" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="E4E-Kj-zo1" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="74" id="WX4-iM-TLu" customClass="NNPublishPlanCell" customModule="Walk" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="74"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="WX4-iM-TLu" id="Wjp-F6-R8N">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="74"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="ZC2-wA-s9z">
+                        <rect key="frame" x="16" y="13" width="55" height="55"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="54.98" id="CCk-ys-r30"/>
+                            <constraint firstAttribute="width" constant="54.99" id="c0V-cu-Ait"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fyV-Va-y34">
+                        <rect key="frame" x="81" y="19" width="37.333333333333343" height="19"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="19.03" id="AER-U4-D8g"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="15"/>
+                        <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Put-87-C0w">
+                        <rect key="frame" x="81" y="51" width="223" height="9"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                        <color key="textColor" red="0.49019607843137253" green="0.49019607843137253" blue="0.49019607843137253" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="seZ-dq-yEo">
+                        <rect key="frame" x="281" y="17.666666666666668" width="23" height="22.000000000000004"/>
+                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                        <state key="normal" image="avatarRgbEss"/>
+                        <connections>
+                            <action selector="walk_reportAction:" destination="WX4-iM-TLu" eventType="touchUpInside" id="dO9-VK-Flo"/>
+                        </connections>
+                    </button>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="Put-87-C0w" firstAttribute="top" secondItem="fyV-Va-y34" secondAttribute="bottom" constant="13.02" id="nYm-8P-BjY"/>
+                    <constraint firstItem="fyV-Va-y34" firstAttribute="leading" secondItem="ZC2-wA-s9z" secondAttribute="trailing" constant="10.01" id="ly6-VP-Vem"/>
+                    <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="Put-87-C0w" secondAttribute="bottom" constant="13.96" id="Z43-KG-2e6"/>
+                    <constraint firstItem="ZC2-wA-s9z" firstAttribute="leading" secondItem="Wjp-F6-R8N" secondAttribute="leading" constant="16.01" id="Hkq-ec-HLs"/>
+                    <constraint firstItem="ZC2-wA-s9z" firstAttribute="top" secondItem="Wjp-F6-R8N" secondAttribute="top" constant="12.98" id="vH0-cz-qfn"/>
+                    <constraint firstAttribute="trailing" secondItem="seZ-dq-yEo" secondAttribute="trailing" constant="15.98" id="JwE-dA-d5k"/>
+                    <constraint firstAttribute="trailing" secondItem="Put-87-C0w" secondAttribute="trailing" constant="15.98" id="zHT-Lq-RVv"/>
+                    <constraint firstItem="fyV-Va-y34" firstAttribute="top" secondItem="Wjp-F6-R8N" secondAttribute="top" constant="18.96" id="k0Q-3j-71R"/>
+                    <constraint firstItem="Put-87-C0w" firstAttribute="leading" secondItem="ZC2-wA-s9z" secondAttribute="trailing" constant="9.99" id="x1l-lQ-oqh"/>
+                    <constraint firstItem="seZ-dq-yEo" firstAttribute="centerY" secondItem="fyV-Va-y34" secondAttribute="centerY" id="McT-hz-H0v"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="Cnj-9h-6F6"/>
+            <connections>
+                <outlet property="walk_desc" destination="Put-87-C0w" id="PSk-Q8-Wyo"/>
+                <outlet property="walk_header" destination="ZC2-wA-s9z" id="4bc-O0-sHX"/>
+                <outlet property="walk_name" destination="fyV-Va-y34" id="SxS-iY-LXr"/>
+            </connections>
+            <point key="canvasLocation" x="-15" y="-78"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="avatarRgbEss" width="23" height="22"/>
+    </resources>
+</document>

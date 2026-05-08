@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23094" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23084"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="vXz-1I-mIo" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="E4E-Kj-zo1" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="Oxx-46-523" customClass="PDOopsView" customModule="Walk" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="VDq-Vq-KgM">
+                    <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                    <connections>
+                        <action selector="walk_hiddenClick:" destination="Oxx-46-523" eventType="touchUpInside" id="r90-3l-4RF"/>
+                    </connections>
+                </button>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="BX7-D3-geE">
+                    <rect key="frame" x="0.0" y="661" width="393" height="191"/>
+                    <subviews>
+                        <button opaque="NO" tag="311" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="9Uf-YS-UYk">
+                            <rect key="frame" x="0.0" y="25" width="393" height="50"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="50.01" id="6hV-EG-H7q"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="18"/>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" title="Report">
+                                <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </state>
+                            <connections>
+                                <action selector="walk_reportAndBlockClick:" destination="Oxx-46-523" eventType="touchUpInside" id="3uH-z9-lGp"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" tag="312" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="lC2-Sq-Vx5">
+                            <rect key="frame" x="0.0" y="95" width="393" height="50"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="49.99" id="SNw-SM-14T"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="18"/>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" title="Block">
+                                <color key="titleColor" red="1" green="0.29019607843137252" blue="0.29019607843137252" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            </state>
+                            <connections>
+                                <action selector="walk_reportAndBlockClick:" destination="Oxx-46-523" eventType="touchUpInside" id="V3L-QF-sgg"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="lC2-Sq-Vx5" firstAttribute="top" secondItem="9Uf-YS-UYk" secondAttribute="bottom" constant="20.03" id="o8M-DI-s6x"/>
+                        <constraint firstItem="lC2-Sq-Vx5" firstAttribute="leading" secondItem="BX7-D3-geE" secondAttribute="leading" id="B4p-WC-3i7"/>
+                        <constraint firstItem="9Uf-YS-UYk" firstAttribute="top" secondItem="BX7-D3-geE" secondAttribute="top" constant="24.98" id="jPn-Kb-qCV"/>
+                        <constraint firstAttribute="trailing" secondItem="lC2-Sq-Vx5" secondAttribute="trailing" id="cDy-79-iTR"/>
+                        <constraint firstAttribute="height" constant="190.97" id="9Fc-Im-60B"/>
+                        <constraint firstAttribute="trailing" secondItem="9Uf-YS-UYk" secondAttribute="trailing" id="WK4-Mx-J7w"/>
+                        <constraint firstItem="9Uf-YS-UYk" firstAttribute="leading" secondItem="BX7-D3-geE" secondAttribute="leading" id="Vqf-hF-WXd"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="YUf-Pk-X9R"/>
+            <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.34999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="VDq-Vq-KgM" secondAttribute="bottom" id="91k-VP-8UQ"/>
+                <constraint firstItem="BX7-D3-geE" firstAttribute="leading" secondItem="YUf-Pk-X9R" secondAttribute="leading" id="gAN-rc-vas"/>
+                <constraint firstItem="VDq-Vq-KgM" firstAttribute="top" secondItem="Oxx-46-523" secondAttribute="top" id="fFf-Hq-p5x"/>
+                <constraint firstItem="VDq-Vq-KgM" firstAttribute="leading" secondItem="Oxx-46-523" secondAttribute="leading" id="ggd-hv-HVN"/>
+                <constraint firstAttribute="trailing" secondItem="VDq-Vq-KgM" secondAttribute="trailing" id="Qjw-vb-8hC"/>
+                <constraint firstAttribute="bottom" secondItem="BX7-D3-geE" secondAttribute="bottom" id="hb2-Ey-4aY"/>
+                <constraint firstItem="YUf-Pk-X9R" firstAttribute="trailing" secondItem="BX7-D3-geE" secondAttribute="trailing" id="8n7-Nq-zZ1"/>
+            </constraints>
+            <connections>
+                <outlet property="walk_white_view" destination="BX7-D3-geE" id="Fje-dk-zEh"/>
+            </connections>
+            <point key="canvasLocation" x="138" y="20"/>
+        </view>
+    </objects>
+</document>
